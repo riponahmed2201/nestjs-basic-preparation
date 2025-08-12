@@ -1,0 +1,143 @@
+### নেস্টজেএস (NestJS) প্রস্তুতি — বাংলা নোটস
+
+এই ফোল্ডারে নেস্টজেএস শেখার জন্য বাংলা ব্যাখ্যা রাখা হয়েছে। প্রতিটি বিষয় একই ধাঁচে সাজানো: ভূমিকা ও পরিচিতি, কেন দরকার, মূল ধারণা, কীভাবে কাজ করে, উদাহরণ, সেরা চর্চা, সাধারণ সমস্যা, সারসংক্ষেপ।
+
+#### নেভিগেশন
+
+- Fundamentals
+  - [Introduction](fundamentals/introduction.md)
+  - [Overview](fundamentals/overview.md)
+  - [First steps](fundamentals/first-steps.md)
+  - [Controllers](fundamentals/controllers.md)
+  - [Providers](fundamentals/providers.md)
+  - [Modules](fundamentals/modules.md)
+  - [Middleware](fundamentals/middleware.md)
+  - [Exception filters](fundamentals/exception-filters.md)
+  - [Pipes](fundamentals/pipes.md)
+  - [Guards](fundamentals/guards.md)
+  - [Interceptors](fundamentals/interceptors.md)
+  - [Custom decorators](fundamentals/custom-decorators.md)
+  - [Custom providers](fundamentals/custom-providers.md)
+  - [Asynchronous providers](fundamentals/asynchronous-providers.md)
+  - [Dynamic modules](fundamentals/dynamic-modules.md)
+  - [Injection scopes](fundamentals/injection-scopes.md)
+  - [Circular dependency](fundamentals/circular-dependency.md)
+  - [Module reference](fundamentals/module-reference.md)
+  - [Lazy-loading modules](fundamentals/lazy-loading-modules.md)
+  - [Execution context](fundamentals/execution-context.md)
+  - [Lifecycle events](fundamentals/lifecycle-events.md)
+  - [Discovery service](fundamentals/discovery-service.md)
+  - [Platform agnosticism](fundamentals/platform-agnosticism.md)
+  - [Testing](fundamentals/testing.md)
+
+- Techniques
+  - [Configuration](../techniques/configuration.md)
+  - [Validation](../techniques/validation.md)
+  - [Caching](../techniques/caching.md)
+  - [Serialization](../techniques/serialization.md)
+  - [Versioning](../techniques/versioning.md)
+  - [Task scheduling](../techniques/task-scheduling.md)
+  - [Queues](../techniques/queues.md)
+  - [Logging](../techniques/logging.md)
+  - [Cookies](../techniques/cookies.md)
+  - [Events](../techniques/events.md)
+  - [Compression](../techniques/compression.md)
+  - [File Upload](../techniques/file-upload.md)
+  - [Streaming files](../techniques/streaming-files.md)
+  - [HTTP modules](../techniques/http-modules.md)
+  - [Session](../techniques/session.md)
+  - [Model-View-Controller](../techniques/mvc.md)
+  - [Performance (Fastify)](../techniques/performance-fastify.md)
+  - [Server-Sent Events](../techniques/sse.md)
+
+- Security
+  - [Authentication](../security/authentication.md)
+  - [Authorization](../security/authorization.md)
+  - [Encryption and Hashing](../security/encryption-hashing.md)
+  - [Helmet](../security/helmet.md)
+  - [CORS](../security/cors.md)
+  - [CSRF Protection](../security/csrf.md)
+  - [Rate limiting](../security/rate-limiting.md)
+
+- GraphQL
+  - [Quick start](../graphql/quick-start.md)
+  - [Resolver](../graphql/resolver.md)
+  - [Subscriptions](../graphql/subscriptions.md)
+  - [Scalars](../graphql/scalars.md)
+  - [Directive](../graphql/directive.md)
+  - [Interface](../graphql/interface.md)
+  - [Unions and Enums](../graphql/unions-enums.md)
+  - [Field middleware](../graphql/field-middleware.md)
+  - [Mapped types](../graphql/mapped-types.md)
+  - [Plugins](../graphql/plugins.md)
+  - [Complexity](../graphql/complexity.md)
+  - [Extensions](../graphql/extensions.md)
+  - [CLI Plugin](../graphql/cli-plugin.md)
+  - [Generating SDL](../graphql/generate-sdl.md)
+  - [Sharing models](../graphql/sharing-models.md)
+  - [Federation](../graphql/federation.md)
+
+- WebSockets
+  - [Gateways](../websockets/gateways.md)
+  - [Exception filters](../websockets/exception-filters.md)
+  - [Pipes](../websockets/pipes.md)
+  - [Guards](../websockets/guards.md)
+  - [Interceptors](../websockets/interceptors.md)
+  - [Adaptors](../websockets/adaptors.md)
+
+- Microservices
+  - [Overview](../microservices/overview.md)
+  - [Transports](../microservices/transports.md)
+  - [Redis](../microservices/redis.md)
+  - [MQTT](../microservices/mqtt.md)
+  - [NATS](../microservices/nats.md)
+  - [RabbitMQ](../microservices/rabbitmq.md)
+  - [Kafka](../microservices/kafka.md)
+  - [gRPC](../microservices/grpc.md)
+  - [Exception filters](../microservices/exception-filters.md)
+  - [Pipes](../microservices/pipes.md)
+  - [Guards](../microservices/guards.md)
+  - [Interceptors](../microservices/interceptors.md)
+
+- OpenAPI
+  - [Introduction](../openapi/introduction.md)
+  - [Types and Parameters](../openapi/types-and-parameters.md)
+  - [Operations](../openapi/operations.md)
+  - [Security](../openapi/security.md)
+  - [Mapped Types](../openapi/mapped-types.md)
+  - [Decorators](../openapi/decorators.md)
+  - [CLI Plugin](../openapi/cli-plugin.md)
+  - [Other features](../openapi/other-features.md)
+
+- Database
+  - [Overview](../database/index.md)
+  - [MikroORM](../database/mikroorm.md)
+  - [TypeORM](../database/typeorm.md)
+  - [Mongoose](../database/mongoose.md)
+  - [Sequelize](../database/sequelize.md)
+  - [Prisma](../database/prisma.md)
+
+- Recipes
+  - [Index](../recipes/index.md)
+  - [REPL](../recipes/repl.md)
+  - [CRUD generator](../recipes/crud-generator.md)
+  - [SWC](../recipes/swc.md)
+  - [Passport](../recipes/passport.md)
+  - [Hot reload](../recipes/hot-reload.md)
+  - [Router module](../recipes/router-module.md)
+  - [Swagger](../recipes/swagger.md)
+  - [Health checks](../recipes/health-checks.md)
+  - [CQRS](../recipes/cqrs.md)
+  - [Compodoc](../recipes/compodoc.md)
+  - [Prisma](../database/prisma.md)
+  - [Sentry](../recipes/sentry.md)
+  - [Serve static](../recipes/serve-static.md)
+  - [Commander](../recipes/commander.md)
+  - [Async local storage](../recipes/async-local-storage.md)
+  - [Necord](../recipes/necord.md)
+  - [Suites (Utomock)](../recipes/suites-utomo%20ck.md)
+  - [API Reference](../recipes/api-reference.md)
+
+পরবর্তী ব্যাচ: Custom providers, Async providers, Dynamic modules, Injection scopes, Circular dependency, Module reference, Lazy-loading modules, Execution context, Lifecycle events, Discovery service, Platform agnosticism, Testing ইত্যাদি।
+
+
